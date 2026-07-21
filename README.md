@@ -4,11 +4,11 @@ RetrofitCommand helps property teams plan work that makes buildings use less ene
 
 [Watch the product demo](docs/demo.webm)
 
-## Who is it for?
+## Business problem and users
 
-It is useful for building owners, energy teams, finance teams, and project managers.
+RetrofitCommand helps property teams plan work that makes buildings use less energy. It is useful for building owners, energy teams, finance teams, and project managers.
 
-## What can you do?
+## Key workflows
 
 - See buildings that need improvement.
 - Compare planned energy savings and costs.
@@ -17,4 +17,36 @@ It is useful for building owners, energy teams, finance teams, and project manag
 - Search the building list.
 - Track energy ratings and targets.
 
-All buildings, costs, and project details are fictional examples.
+## Angular highlights
+
+The product uses Angular to organise separate pages, forms, checks, and shared information. Forms warn users when information is missing. Automated checks and a production build confirm that the product works correctly.
+
+## Architecture and state flow
+
+The product is split into clear pages. Shared information is kept in one central place, while each page manages only the search box, filters, or form currently being used. A user action updates the shared information and every related page shows the new result.
+
+## Accessibility and responsive behaviour
+
+Buttons, forms, and links can be used with a keyboard. Labels explain what each field does, and important information is shown with words, not only colours. The layout also adjusts for tablets and phones.
+
+## Run and verify
+
+These commands install the project, check it, and start it on a computer:
+
+```bash
+npm ci
+npm test -- --watch=false
+npm run build
+npm start
+```
+
+## Structure
+
+- `src/` — the product pages, actions, and design.
+- `docs/demo.webm` — a short video showing the product.
+- `package.json` — the commands and packages needed to run it.
+- `README.md` — this simple product guide.
+
+## Tradeoffs and roadmap
+
+This project uses sample information and does not connect to a real company system. A future version could connect to building meters, add funding plans, contractor updates, and document storage.
